@@ -331,5 +331,3 @@ This project is open source and available under the MIT License.
 ## Support
 
 For issues or questions, please check the troubleshooting section or create an issue in the project repository.
-#   L o a n - A p p r o v a l - P r e d i c t i o n - s y s t e m  
- 
